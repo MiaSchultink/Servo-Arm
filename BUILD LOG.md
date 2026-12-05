@@ -1,6 +1,8 @@
 
 <details>
-<summary><sub>💡 <i>Check out my next project</i></sub></summary>
+<summary>💡 <i>Check out my next project</i></summary>
+  
+<img width="444" height="765" alt="image" src="https://github.com/user-attachments/assets/b9b2dee4-6bcf-4e4d-b5bf-b62553ed6c91" />
 
 > I'm reviving my old 1.2 meter tall Meccano robot. Documenting how it's going so far here [Github](https://github.com/MiaSchultink/Meccano-Robot)].
 
