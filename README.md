@@ -16,7 +16,7 @@ Software: C++ (Arduino) + Python
 <details>
 <summary><b>Check it out!</b></summary>
   
-<img width="720" height="1280" alt="487706EE-E53C-473C-B888-44B864DD65EF_1_106_c" src="https://github.com/user-attachments/assets/07d69248-0d92-43cc-9470-225ce5bbf661" />
+<img width="888" height="1530" alt="image" src="https://github.com/user-attachments/assets/b9b2dee4-6bcf-4e4d-b5bf-b62553ed6c91" />
 
 > Documenting how it's going so far here [Github](https://github.com/MiaSchultink/Meccano-Robot)].
 
