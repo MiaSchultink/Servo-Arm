@@ -1,6 +1,6 @@
 
 <details>
-<summary>💡 <i>Check out my next project</i></summary>
+<summary>💡 <i>Expand to check out my next project</i></summary>
   
 <img width="768" height="1024" alt="B69EB0DA-C8A6-41CC-A1FA-861D48E3D2D3_1_105_c" src="https://github.com/user-attachments/assets/da52f08e-5902-4f90-9d77-b151fd234153" />
 
